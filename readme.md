@@ -1,38 +1,36 @@
-# sv
+# SmplrChess
+## _A Smplr Way To Play Chess_
 
-Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
+![Language](https://badgen.net/badge/license/MIT/red) ![Language](https://badgen.net/badge/library/Svelte/red) ![Language](https://badgen.net/badge/library/Capacitor/blue)
 
-## Creating a project
+My past hubris once cursed me to make a chess app due to my trivial woes with other chess apps.
 
-If you're seeing this, you've probably already done this step. Congrats!
+My current hubris has cursed me to remake it.
 
-```sh
-# create a new project in the current directory
-npx sv create
+SmplrChess.
 
-# create a new project in my-app
-npx sv create my-app
-```
+## Roadmap
 
-## Developing
+### Phase 1
+- [x] Svelte/Capacitor Scaffolding
+- [ ] Chessboard Interface
+- [ ] Move enforcement
+- [ ] Local vs AI
+- [ ] Local Pass 'n' Play
+- [ ] Interface
+- [ ] Settings (Localstorage)
+- [ ] Quality of Life
 
-Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+### Phase 2
+- [ ] Loading screens
+- [ ] Haptics, Sounds
+- [ ] Undo, Hints
+- [ ] Simple game over summary 
+- [ ] Themes
 
-```sh
-npm run dev
+### Phase 3
+- [ ] PGN Replay Screen
+- [ ] Social media share
+- [ ] Puzzles
+- [ ] Easter Eggs
 
-# or start the server and open the app in a new browser tab
-npm run dev -- --open
-```
-
-## Building
-
-To create a production version of your app:
-
-```sh
-npm run build
-```
-
-You can preview the production build with `npm run preview`.
-
-> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
