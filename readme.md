@@ -1,27 +1,38 @@
-# SmplrChess
-## _A Smplr Way To Play Chess_
+# sv
 
-![Language](https://badgen.net/badge/license/MIT/red) ![Language](https://badgen.net/badge/language/Node.JS/green) ![Language](https://badgen.net/badge/language/Android.JS/green)
+Everything you need to build a Svelte project, powered by [`sv`](https://github.com/sveltejs/cli).
 
+## Creating a project
 
-A problem that's plagued me for too long is that Chess apps are way too complicated.
+If you're seeing this, you've probably already done this step. Congrats!
 
-This game has existed for thousands of years and it's still so damn complicated to play it on your phone?
+```sh
+# create a new project in the current directory
+npx sv create
 
-Well, if you're like me, for you there's SmplrChess, it's just chess. That's it.
+# create a new project in my-app
+npx sv create my-app
+```
 
-## Credits
-[Zhang Zeyu - Chess AI](https://github.com/zeyu2001/chess-ai)
-[Chessboard.JS](https://chessboardjs.com)
-[Chess.JS](https://github.com/jhlywa/chess.js)
+## Developing
+
+Once you've created a project and installed dependencies with `npm install` (or `pnpm install` or `yarn`), start a development server:
+
+```sh
+npm run dev
+
+# or start the server and open the app in a new browser tab
+npm run dev -- --open
+```
 
 ## Building
-In case you want to contribute, here you go.
-Install [Node.js](https://nodejs.org/)
-Then just install the dependencies and start.
+
+To create a production version of your app:
+
 ```sh
-npm install androidjs
-npm install -g androidjs-builder
-npm install
 npm run build
 ```
+
+You can preview the production build with `npm run preview`.
+
+> To deploy your app, you may need to install an [adapter](https://svelte.dev/docs/kit/adapters) for your target environment.
