@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">smplrchess</string>
+    <string name="title_activity_main">smplrchess</string>
+    <string name="package_name">smplrchess.zombienw.com</string>
+    <string name="custom_url_scheme">smplrchess.zombienw.com</string>
+</resources>
